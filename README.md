@@ -1,78 +1,45 @@
 <div align="center">
 
-<img src="./assets/mascot.jpg" width="150" alt="KRISHN4W mascot in a formal black suit and glasses"/>
+<img src="./assets/portfolio-hero.svg" width="100%" alt="KRISHN4W — Independent developer. Build with purpose. Improve every day."/>
 
-# KRISHN4W
-
-**Independent Developer · Android & Web · Open Source**
-
-*Build with purpose. Improve every day.*
-
-[Projects](#projects) &nbsp; / &nbsp; [Engineering](#engineering) &nbsp; / &nbsp; [Activity](#github-activity) &nbsp; / &nbsp; [About](#about)
+[Products](#01--products) &nbsp; / &nbsp; [Engineering](#02--engineering) &nbsp; / &nbsp; [Activity](#03--github-activity) &nbsp; / &nbsp; [About](#04--about)
 
 </div>
 
----
+## 01 / Products
 
-## Projects
+Two published Android experiences, designed around usability and a minimal interface.
 
-<table>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="./assets/yuro-logo.png" width="76" alt="Original YURO logo"/></a>
-</td>
-<td valign="middle">
-<strong>YURO OTAKU Studio</strong><br/>
-Android · Anime &amp; manga<br/>
-<sub>A mobile-first media experience with an emphasis on intuitive interfaces and performance.</sub><br/><br/>
-<a href="https://github.com/krishn4w/YURO-ANDROID">Repository</a> · <a href="https://github.com/krishn4w/YURO-ANDROID/releases">Release notes</a>
-</td>
-</tr>
-</table>
+<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="./assets/product-yuro.svg" width="100%" alt="YURO OTAKU Studio v1.0.4, 53.3 MB"/></a>
 
-[![Download YURO APK](https://img.shields.io/badge/Download_APK-v1.0.4-eeeeee?style=for-the-badge&logo=android&logoColor=ffffff&labelColor=171717)](https://github.com/krishn4w/YURO-ANDROID/releases/download/v1.0.4/YURO-OTAKU-Studio-v1.0.4.apk)
-[![Stars](https://img.shields.io/github/stars/krishn4w/YURO-ANDROID?style=flat-square&color=555555)](https://github.com/krishn4w/YURO-ANDROID/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/krishn4w/YURO-ANDROID/total?style=flat-square&color=555555)](https://github.com/krishn4w/YURO-ANDROID/releases)
+Discover anime and comics, browse airing schedules, watch available episodes, read supported chapters and manage your collection. Availability depends on content sources and region.
 
-<details>
-<summary>Preview YURO</summary>
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.4-f0f0f0?style=for-the-badge&logo=android&logoColor=white&labelColor=171717)](https://github.com/krishn4w/YURO-ANDROID/releases/download/v1.0.4/YURO-OTAKU-Studio-v1.0.4.apk) &nbsp; [Repository](https://github.com/krishn4w/YURO-ANDROID) · [Release notes](https://github.com/krishn4w/YURO-ANDROID/releases/tag/v1.0.4)
 
-<img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/screenshots.jpg" width="100%" alt="YURO Android application screenshots"/>
+<a href="https://github.com/krishn4w/YURO-ANDROID/blob/main/assets/screenshots.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/screenshots.jpg" width="100%" alt="Actual YURO application screenshots"/></a>
 
-</details>
+<a href="https://github.com/krishn4w/Youplay"><img src="./assets/product-youplay.svg" width="100%" alt="Youplay 1.0.0, 26.9 MB"/></a>
 
-<table>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://github.com/krishn4w/Youplay"><img src="./assets/youplay-logo.png" width="76" alt="Original Youplay controller symbol logo"/></a>
-</td>
-<td valign="middle">
-<strong>Youplay</strong><br/>
-Android · Offline visual novel player<br/>
-<sub>Play compatible local Ren'Py games with customizable controls, a personal library and save management.</sub><br/><br/>
-<a href="https://github.com/krishn4w/Youplay">Repository</a> · <a href="https://github.com/krishn4w/Youplay/releases">Release notes</a> · <a href="https://github.com/krishn4w/Youplay/blob/main/LICENSE">MIT license</a>
-</td>
-</tr>
-</table>
+Play compatible local Ren'Py visual novels offline. Import archives or folders, customize touch controls, organize your library and back up saves. Android 10+ / ARM64.
 
-[![Download Youplay APK](https://img.shields.io/badge/Download_APK-v1.0.0-eeeeee?style=for-the-badge&logo=android&logoColor=ffffff&labelColor=171717)](https://github.com/krishn4w/Youplay/releases/download/1.0.0/Youplay-1.0.0-arm64.apk)
-[![Stars](https://img.shields.io/github/stars/krishn4w/Youplay?style=flat-square&color=555555)](https://github.com/krishn4w/Youplay/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/krishn4w/Youplay/total?style=flat-square&color=555555)](https://github.com/krishn4w/Youplay/releases)
-
-<details>
-<summary>Preview Youplay</summary>
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-f0f0f0?style=for-the-badge&logo=android&logoColor=white&labelColor=171717)](https://github.com/krishn4w/Youplay/releases/download/1.0.0/Youplay-1.0.0-arm64.apk) &nbsp; [Repository](https://github.com/krishn4w/Youplay) · [Release notes](https://github.com/krishn4w/Youplay/releases/tag/1.0.0)
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/library.webp" width="30%" alt="Library"/>
-<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/favourites.webp" width="30%" alt="Favourites"/>
-<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/sort-library.webp" width="30%" alt="Sort library"/>
+<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/library.webp" width="30%" alt="Youplay library"/>
+<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/favourites.webp" width="30%" alt="Youplay favourites"/>
+<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/sort-library.webp" width="30%" alt="Youplay sorting"/>
 </p>
 
-</details>
+<sub>Actual app screenshots. Youplay's public source publication and verified build guide remain pending.</sub>
 
----
+### Release dashboard
 
-## Engineering
+<img src="./assets/release-dashboard.svg" width="100%" alt="Verified release snapshot: 2 published apps, 4 APK downloads, 1 star across the featured repositories"/>
+
+[![YURO downloads](https://img.shields.io/github/downloads/krishn4w/YURO-ANDROID/total?label=YURO%20downloads&style=flat-square&color=555555)](https://github.com/krishn4w/YURO-ANDROID/releases)
+[![Youplay downloads](https://img.shields.io/github/downloads/krishn4w/Youplay/total?label=Youplay%20downloads&style=flat-square&color=555555)](https://github.com/krishn4w/Youplay/releases)
+
+## 02 / Engineering
 
 **Mobile & native**  
 ![Kotlin](https://img.shields.io/badge/Kotlin-171717?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-171717?style=flat-square&logo=android&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-171717?style=flat-square&logo=cplusplus&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-171717?style=flat-square&logo=gradle&logoColor=white)
@@ -93,7 +60,7 @@ Android · Offline visual novel player<br/>
 
 ---
 
-## GitHub activity
+## 03 / GitHub activity
 
 <div align="center">
 
@@ -116,11 +83,11 @@ Android · Offline visual novel player<br/>
 
 </details>
 
-<sub>Dynamic statistics are supplied by external services and may be cached or temporarily unavailable. <a href="https://github.com/krishn4w">View native GitHub activity.</a></sub>
+<sub>Dynamic statistics are cached by external services. If a card is unavailable, <a href="https://github.com/krishn4w">view native GitHub activity.</a></sub>
 
 ---
 
-## About
+## 04 / About
 
 I build mobile applications, web experiences and practical developer tools. My focus is clean design, responsive interfaces, performance and learning through building. I share my work so others can explore, learn and contribute.
 
