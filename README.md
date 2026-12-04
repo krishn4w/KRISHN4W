@@ -1,82 +1,86 @@
 <div align="center">
 <img src="./assets/banner.svg" width="100%" alt="KRISHN4W — Independent developer"/>
 
-**Android development · Developer tools · Open source**
+[![GitHub](https://img.shields.io/github/followers/krishn4w?label=Follow&style=flat-square&logo=github&color=555555)](https://github.com/krishn4w)
+[![Repositories](https://img.shields.io/badge/Explore-repositories-333333?style=flat-square&logo=github)](https://github.com/krishn4w?tab=repositories)
 
-Building simple, fast and useful software.
-
-[![Repositories](https://img.shields.io/badge/Repositories-181818?style=flat-square&logo=github&logoColor=white)](https://github.com/krishn4w?tab=repositories)
-[![Follow](https://img.shields.io/github/followers/krishn4w?style=flat-square&color=555555&label=Follow&logo=github)](https://github.com/krishn4w)
+[Projects](#featured-projects) · [Stack](#technology-stack) · [Analytics](#github-analytics)
 
 </div>
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/krishn4w/YURO-ANDROID"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/yuro-banner.svg" width="100%" alt="YURO Android"/></a>
-<h3>YURO Android</h3>
-<p>Mobile-first media experience with a focus on interface design and performance.</p>
-<a href="https://github.com/krishn4w/YURO-ANDROID">Source</a> · <a href="https://github.com/krishn4w/YURO-ANDROID/releases">Releases</a>
-</td>
-<td width="50%" valign="top">
+
+**YURO Android** — A mobile-first anime and manga experience, with an emphasis on intuitive interfaces and performance.
+
+[![Repository](https://img.shields.io/badge/Source-181818?style=flat-square&logo=github)](https://github.com/krishn4w/YURO-ANDROID)
+[![Release](https://img.shields.io/github/v/release/krishn4w/YURO-ANDROID?style=flat-square&color=555555&label=Release)](https://github.com/krishn4w/YURO-ANDROID/releases)
+[![Stars](https://img.shields.io/github/stars/krishn4w/YURO-ANDROID?style=flat-square&color=555555)](https://github.com/krishn4w/YURO-ANDROID/stargazers)
+
 <a href="https://github.com/krishn4w/Youplay"><img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/youplay-hero.svg" width="100%" alt="Youplay"/></a>
-<h3><img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/youplay-icon.png" width="24" alt=""/> Youplay</h3>
-<p>Ren'Py plugin and tools for interactive media experiences.</p>
-<a href="https://github.com/krishn4w/Youplay">Repository</a> · <a href="https://github.com/krishn4w/Youplay/releases">Releases</a>
-</td>
-</tr>
-</table>
 
-## Technologies
+**<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/youplay-icon.png" width="24" alt=""/> Youplay** — An Android application for playing compatible local Ren'Py visual novels offline, with customizable controls and library management.
 
-**Languages**
+[![Repository](https://img.shields.io/badge/Repository-181818?style=flat-square&logo=github)](https://github.com/krishn4w/Youplay)
+[![Release](https://img.shields.io/github/v/release/krishn4w/Youplay?style=flat-square&color=555555&label=Release)](https://github.com/krishn4w/Youplay/releases)
+[![MIT](https://img.shields.io/github/license/krishn4w/Youplay?style=flat-square&color=555555)](https://github.com/krishn4w/Youplay/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/krishn4w/Youplay?style=flat-square&color=555555)](https://github.com/krishn4w/Youplay/stargazers)
 
-![Kotlin](https://img.shields.io/badge/Kotlin-181818?style=flat-square&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-181818?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css&logoColor=white)
+## Technology stack
 
-**Platforms & tools**
+**Mobile & native**
 
-![Android](https://img.shields.io/badge/Android-181818?style=flat-square&logo=android&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-181818?style=flat-square&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-181818?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-181818?style=for-the-badge&logo=android&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-181818?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-181818?style=for-the-badge&logo=gradle&logoColor=white)
 
-## GitHub statistics
+**Scripting & web**
+
+![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css&logoColor=white)
+
+**Development tools**
+
+![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
+
+## GitHub analytics
 
 <div align="center">
+<a href="https://github.com/krishn4w"><img width="600" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=krishn4w&amp;show_icons=true&amp;theme=dark&amp;bg_color=161616&amp;border_color=666666&amp;title_color=ffffff&amp;icon_color=c8c8c8&amp;text_color=c8c8c8&amp;cache_seconds=21600"/></a>
 
-<a href="https://github.com/krishn4w"><img width="495" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=krishn4w&amp;show_icons=true&amp;theme=dark&amp;bg_color=161616&amp;border_color=666666&amp;title_color=ffffff&amp;icon_color=c8c8c8&amp;text_color=c8c8c8&amp;cache_seconds=21600"/></a>
+<a href="https://github.com/krishn4w"><img width="600" alt="Contribution streak" src="https://streak-stats.demolab.com?user=krishn4w&amp;theme=dark&amp;background=161616&amp;border=666666&amp;ring=cccccc&amp;fire=cccccc&amp;currStreakLabel=ffffff&amp;sideLabels=cccccc&amp;dates=999999"/></a>
 
-<a href="https://github.com/krishn4w"><img width="495" alt="Contribution streak" src="https://streak-stats.demolab.com?user=krishn4w&amp;theme=dark&amp;background=161616&amp;border=666666&amp;ring=cccccc&amp;fire=cccccc&amp;currStreakLabel=ffffff&amp;sideLabels=cccccc&amp;dates=999999"/></a>
+<a href="https://github.com/krishn4w?tab=repositories"><img width="600" alt="Most used languages by public repository source" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishn4w&amp;layout=compact&amp;theme=dark&amp;bg_color=161616&amp;border_color=666666&amp;title_color=ffffff&amp;text_color=c8c8c8&amp;exclude_repo=krishn4w&amp;langs_count=8"/></a>
 
-<a href="https://github.com/krishn4w?tab=repositories"><img width="495" alt="Most used languages by public repository source" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishn4w&amp;layout=compact&amp;theme=dark&amp;bg_color=161616&amp;border_color=666666&amp;title_color=ffffff&amp;text_color=c8c8c8&amp;exclude_repo=krishn4w&amp;langs_count=8"/></a>
+<a href="https://github.com/krishn4w/YURO-ANDROID"><img width="600" src="./assets/source-breakdown.svg" alt="Verified YURO Android source snapshot: Kotlin 98.38%, C++ 1.62% among .kt and .cpp files"/></a>
 
 </div>
 
-## Contribution activity
+<sub>Language breakdowns measure published source composition, not hours spent coding. The YURO chart is a December 2026 snapshot; other analytics are provided by external dynamic services.</sub>
+
+### Contribution activity
 
 [![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=krishn4w&bg_color=161616&color=cccccc&line=dddddd&point=ffffff&area=true&area_color=666666&custom_title=Contribution%20activity)](https://github.com/krishn4w)
 
-## GitHub trophies
+### Achievements
 
 <div align="center">
-
 <a href="https://github.com/krishn4w"><img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=krishn4w&amp;theme=onedark&amp;column=3&amp;margin-w=8&amp;margin-h=8&amp;no-frame=true"/></a>
-
 </div>
 
 ## Development philosophy
 
-I build software around clean interfaces, useful features and reliable performance. I share my work so other developers can explore, learn and improve it.
+I build practical software with clean interfaces, thoughtful interaction design and an emphasis on reliability. I share my projects to make learning and collaboration easier.
 
 <div align="center">
 
 **Build · Refine · Share**
+
+[Explore my repositories](https://github.com/krishn4w?tab=repositories)
 
 </div>
