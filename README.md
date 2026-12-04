@@ -10,17 +10,23 @@
 
 ## Featured projects
 
-<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/yuro-banner.svg" width="100%" alt="YURO Android"/></a>
+Applications built around practical features, minimal interfaces and a better mobile experience.
 
-**YURO Android** — A mobile-first anime and manga experience, with an emphasis on intuitive interfaces and performance.
+<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="./assets/yuro-logo.svg" width="68" alt="Original YURO logo" align="left"/></a>
+
+### YURO Android
+
+A mobile-first anime and manga experience, with an emphasis on intuitive interfaces and performance.
 
 [![Repository](https://img.shields.io/badge/Source-181818?style=flat-square&logo=github)](https://github.com/krishn4w/YURO-ANDROID)
 [![Release](https://img.shields.io/github/v/release/krishn4w/YURO-ANDROID?style=flat-square&color=555555&label=Release)](https://github.com/krishn4w/YURO-ANDROID/releases)
 [![Stars](https://img.shields.io/github/stars/krishn4w/YURO-ANDROID?style=flat-square&color=555555)](https://github.com/krishn4w/YURO-ANDROID/stargazers)
 
-<a href="https://github.com/krishn4w/Youplay"><img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/youplay-hero.svg" width="100%" alt="Youplay"/></a>
+<a href="https://github.com/krishn4w/Youplay"><img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/youplay-icon.png" width="68" alt="Original Youplay controller logo" align="left"/></a>
 
-**<img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/youplay-icon.png" width="24" alt=""/> Youplay** — An Android application for playing compatible local Ren'Py visual novels offline, with customizable controls and library management.
+### Youplay
+
+An Android application for playing compatible local Ren'Py visual novels offline, with customizable controls and library management.
 
 [![Repository](https://img.shields.io/badge/Repository-181818?style=flat-square&logo=github)](https://github.com/krishn4w/Youplay)
 [![Release](https://img.shields.io/github/v/release/krishn4w/Youplay?style=flat-square&color=555555&label=Release)](https://github.com/krishn4w/Youplay/releases)
@@ -28,6 +34,8 @@
 [![Stars](https://img.shields.io/github/stars/krishn4w/Youplay?style=flat-square&color=555555)](https://github.com/krishn4w/Youplay/stargazers)
 
 ## Technology stack
+
+Languages and tools I work with; measured public-source usage is shown separately in Analytics.
 
 **Mobile & native**
 
@@ -79,7 +87,7 @@ I build practical software with clean interfaces, thoughtful interaction design 
 
 <div align="center">
 
-**Build · Refine · Share**
+**Build with purpose. Improve every day.**
 
 [Explore my repositories](https://github.com/krishn4w?tab=repositories)
 
