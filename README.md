@@ -10,13 +10,15 @@
 
 Three Android projects, one design philosophy: reduce friction, keep the interface focused, and build around the user's actual workflow.
 
-<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="assets/product-yuro.svg" width="100%" alt="YURO OTAKU Studio v1.0.4"/></a>
+<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="assets/product-yuro.svg" width="100%" alt="YURO OTAKU Studio v1.0.6"/></a>
 
 **Entertainment, discovery and personal collections.** Anime discovery, episode playback, manga reading, airing calendar, saved chapters, favorites and progress.
 
-<a href="https://github.com/krishn4w/YURO-ANDROID/blob/main/assets/screenshots.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/screenshots.jpg" width="100%" alt="Actual YURO Android interface screenshots"/></a>
+**New in v1.0.6:** Manga viewer and settings update, released December 5, 2026.
 
-**[Download Android APK](https://github.com/krishn4w/YURO-ANDROID/releases/download/v1.0.4/YURO-OTAKU-Studio-v1.0.4.apk)** · [Product repository](https://github.com/krishn4w/YURO-ANDROID) · [Release notes](https://github.com/krishn4w/YURO-ANDROID/releases/tag/v1.0.4)
+<a href="https://github.com/krishn4w/YURO-ANDROID/blob/main/assets/screenshots.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/screenshots.jpg" width="100%" alt="Actual YURO Android interface screenshots from an earlier build"/></a>
+
+**[Download Android APK](https://github.com/krishn4w/YURO-ANDROID/releases/download/1.0.6/YURO-OTAKU-Studio-v1.0.6.apk)** · [Product repository](https://github.com/krishn4w/YURO-ANDROID) · [Release notes](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6)
 
 <sub>Online content availability varies by source and region.</sub>
 
@@ -84,7 +86,7 @@ Three Android projects, one design philosophy: reduce friction, keep the interfa
 
 | Project | Public release |
 | :--- | :--- |
-| [YURO OTAKU Studio](https://github.com/krishn4w/YURO-ANDROID) | [v1.0.4](https://github.com/krishn4w/YURO-ANDROID/releases/tag/v1.0.4) |
+| [YURO OTAKU Studio](https://github.com/krishn4w/YURO-ANDROID) | [v1.0.6](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6) |
 | [Youplay](https://github.com/krishn4w/Youplay) | [1.0.0](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) |
 | [YROP](https://github.com/krishn4w/YROP) | Release candidate pending upload |
 
