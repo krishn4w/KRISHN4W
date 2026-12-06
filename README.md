@@ -2,13 +2,17 @@
 
 <img src="assets/portfolio-hero.svg" width="100%" alt="KRISHN4W — Independent developer. Build with purpose. Refine without limits."/>
 
-[Products](#products) &nbsp; · &nbsp; [Engineering](#engineering) &nbsp; · &nbsp; [Activity](#activity) &nbsp; · &nbsp; [About](#about)
+[Products](#products) &nbsp; · &nbsp; [Upcoming](#upcoming) &nbsp; · &nbsp; [Engineering](#engineering) &nbsp; · &nbsp; [Activity](#activity) &nbsp; · &nbsp; [About](#about)
 
 </div>
 
+<img src="assets/release-dashboard.svg" width="100%" alt="Five projects: two released APKs, one public release candidate, two upcoming apps"/>
+
 ## Products
 
-Three Android projects, one design philosophy: reduce friction, keep the interface focused, and build around the user's actual workflow.
+Five Android projects, one design philosophy: focused interfaces, useful features and a consistent user experience.
+
+### Available to explore
 
 <a href="https://github.com/krishn4w/YURO-ANDROID"><img src="assets/product-yuro.svg" width="100%" alt="YURO OTAKU Studio v1.0.6"/></a>
 
@@ -54,6 +58,36 @@ Three Android projects, one design philosophy: reduce friction, keep the interfa
 
 <sub>Owner-tested Android release candidate; signed APK and full source upload pending.</sub>
 
+## Upcoming
+
+These two applications are in release preparation. Public APKs are not yet available.
+
+<img src="assets/product-chess-yu.svg" width="100%" alt="Chess-Yu — upcoming Android chess app"/>
+
+**One move closer.** Chess for solo practice, nearby friends and online matches, with a clean board-first interface.
+
+| Play | Improve |
+| :--- | :--- |
+| Offline character opponents and adjustable practice strength (1–3000) | Local engine suggestions and game review |
+| Pass & Play, Bluetooth and online friend rooms | 14 offline lessons, saved games and PGN |
+| 17 character opponents | Seven board palettes and configurable aids |
+
+<sub>Version 1.0.0 planned · Practice strength is approximate, not certified Elo. Signed release and multiplayer verification pending.</sub>
+
+<br/>
+
+<img src="assets/product-math-yu.svg" width="100%" alt="MatH-Yu — upcoming mathematics workspace"/>
+
+**Mathematics, in your hands.** A native Android scientific toolkit with black-and-orange styling, mathematical keyboards and interactive plots.
+
+| Mathematical tools | Everyday instruments |
+| :--- | :--- |
+| Basic and scientific calculator | Unit and currency conversion |
+| Equations, derivatives, integrals and limits | Dimensions, finance and everyday calculations |
+| Cartesian graphing, tracing and intercept analysis | Sensor-based compass and level |
+
+<sub>Version 1.0.0 planned · Core math tools work offline. No AI dependency. Signed release pending.</sub>
+
 ## Engineering
 
 | Focus | Tools and technologies |
@@ -84,11 +118,13 @@ Three Android projects, one design philosophy: reduce friction, keep the interfa
 
 ## Activity
 
-| Project | Public release |
+| Project | Release status |
 | :--- | :--- |
 | [YURO OTAKU Studio](https://github.com/krishn4w/YURO-ANDROID) | [v1.0.6](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6) |
 | [Youplay](https://github.com/krishn4w/Youplay) | [1.0.0](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) |
-| [YROP](https://github.com/krishn4w/YROP) | Release candidate pending upload |
+| [YROP](https://github.com/krishn4w/YROP) | Public project; release candidate APK pending |
+| Chess-Yu | 1.0.0 — in preparation |
+| MatH-Yu | 1.0.0 — in preparation |
 
 <div align="center">
 <a href="https://github.com/krishn4w"><img src="https://github-readme-activity-graph.vercel.app/graph?username=krishn4w&amp;bg_color=080808&amp;color=cccccc&amp;line=ffffff&amp;point=ffffff&amp;area=true&amp;area_color=666666&amp;custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity"/></a>
@@ -98,7 +134,7 @@ Three Android projects, one design philosophy: reduce friction, keep the interfa
 
 ## About
 
-I build Android applications, web experiences and practical developer tools. My focus is making complex workflows feel simple through thoughtful design, responsive interfaces and iterative engineering.
+I build Android applications, web experiences and practical developer tools — spanning entertainment, visual novels, productivity, chess and mathematics. My focus is making complex workflows feel simple through thoughtful design, responsive interfaces and iterative engineering.
 
 <div align="center">
 
