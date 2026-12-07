@@ -2,17 +2,17 @@
 
 <img src="assets/portfolio-hero.svg" width="100%" alt="KRISHN4W — Independent developer. Build with purpose. Refine without limits."/>
 
-[Products](#products) &nbsp; · &nbsp; [Upcoming](#upcoming) &nbsp; · &nbsp; [Engineering](#engineering) &nbsp; · &nbsp; [Activity](#activity) &nbsp; · &nbsp; [About](#about)
+[Products](#products) &nbsp; · &nbsp; [Private releases](#private-releases) &nbsp; · &nbsp; [Engineering](#engineering) &nbsp; · &nbsp; [Activity](#activity) &nbsp; · &nbsp; [About](#about)
 
 </div>
 
-<img src="assets/release-dashboard.svg" width="100%" alt="Five projects: two released APKs, one public release candidate, two upcoming apps"/>
+<img src="assets/release-dashboard.svg" width="100%" alt="Six showcased projects: two public APK releases, one public candidate project, three private APK releases"/>
 
 ## Products
 
-Five Android projects, one design philosophy: focused interfaces, useful features and a consistent user experience.
+Six Android projects, one design philosophy: focused interfaces, useful features and a consistent user experience.
 
-### Available to explore
+### Public projects
 
 <a href="https://github.com/krishn4w/YURO-ANDROID"><img src="assets/product-yuro.svg" width="100%" alt="YURO OTAKU Studio v1.0.6"/></a>
 
@@ -58,11 +58,11 @@ Five Android projects, one design philosophy: focused interfaces, useful feature
 
 <sub>Owner-tested Android release candidate; signed APK and full source upload pending.</sub>
 
-## Upcoming
+## Private releases
 
-These two applications are in release preparation. Public APKs are not yet available.
+These three applications have APK assets attached to private GitHub releases. Public APK access is not available.
 
-<img src="assets/product-chess-yu.svg" width="100%" alt="Chess-Yu — upcoming Android chess app"/>
+<img src="assets/product-chess-yu.svg" width="100%" alt="Chess-Yu — private Android chess release"/>
 
 **One move closer.** Chess for solo practice, nearby friends and online matches, with a clean board-first interface.
 
@@ -72,11 +72,11 @@ These two applications are in release preparation. Public APKs are not yet avail
 | Pass & Play, Bluetooth and online friend rooms | 14 offline lessons, saved games and PGN |
 | 17 character opponents | Seven board palettes and configurable aids |
 
-<sub>Version 1.0.0 planned · Practice strength is approximate, not certified Elo. Signed release and multiplayer verification pending.</sub>
+<sub>v1.0.0 private release · Practice strength is approximate, not certified Elo. Independent multiplayer verification remains separate.</sub>
 
 <br/>
 
-<img src="assets/product-math-yu.svg" width="100%" alt="MatH-Yu — upcoming mathematics workspace"/>
+<img src="assets/product-math-yu.svg" width="100%" alt="MatH-Yu — private mathematics release"/>
 
 **Mathematics, in your hands.** A native Android scientific toolkit with black-and-orange styling, mathematical keyboards and interactive plots.
 
@@ -86,7 +86,21 @@ These two applications are in release preparation. Public APKs are not yet avail
 | Equations, derivatives, integrals and limits | Dimensions, finance and everyday calculations |
 | Cartesian graphing, tracing and intercept analysis | Sensor-based compass and level |
 
-<sub>Version 1.0.0 planned · Core math tools work offline. No AI dependency. Signed release pending.</sub>
+<sub>v1.0.1 private release · Core math tools work offline. No AI dependency.</sub>
+
+<br/>
+
+<img src="assets/product-host-yu.svg" width="100%" alt="Host-Yu — private mobile development release"/>
+
+**Your portable server.** Host HTML websites and compatible Python projects directly on Android, edit code and manage local projects.
+
+| Development | Hosting |
+| :--- | :--- |
+| Code workspace with up to 12 tabs | HTML, CSS, JavaScript and Flask/WSGI |
+| Python 3.11 console and project ZIP export | Localhost by default, optional LAN access |
+| File explorer and three themes | Server logs and response checks |
+
+<sub>v1.0.0 private release · Android 8+ / ARM64. Not a public tunneling service.</sub>
 
 ## Engineering
 
@@ -123,8 +137,9 @@ These two applications are in release preparation. Public APKs are not yet avail
 | [YURO OTAKU Studio](https://github.com/krishn4w/YURO-ANDROID) | [v1.0.6](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6) |
 | [Youplay](https://github.com/krishn4w/Youplay) | [1.0.0](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) |
 | [YROP](https://github.com/krishn4w/YROP) | Public project; release candidate APK pending |
-| Chess-Yu | 1.0.0 — in preparation |
-| MatH-Yu | 1.0.0 — in preparation |
+| Chess-Yu | v1.0.0 — private release |
+| MatH-Yu | v1.0.1 — private release |
+| Host-Yu | v1.0.0 — private release |
 
 <div align="center">
 <a href="https://github.com/krishn4w"><img src="https://github-readme-activity-graph.vercel.app/graph?username=krishn4w&amp;bg_color=080808&amp;color=cccccc&amp;line=ffffff&amp;point=ffffff&amp;area=true&amp;area_color=666666&amp;custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity"/></a>
@@ -134,7 +149,7 @@ These two applications are in release preparation. Public APKs are not yet avail
 
 ## About
 
-I build Android applications, web experiences and practical developer tools — spanning entertainment, visual novels, productivity, chess and mathematics. My focus is making complex workflows feel simple through thoughtful design, responsive interfaces and iterative engineering.
+I build Android applications, web experiences and practical developer tools — spanning entertainment, visual novels, productivity, chess, mathematics and mobile development. My focus is making complex workflows feel simple through thoughtful design, responsive interfaces and iterative engineering.
 
 <div align="center">
 
