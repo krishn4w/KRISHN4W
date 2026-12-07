@@ -18,12 +18,12 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/krishn4w/YROP"><img src="assets/icons/yrop.svg" width="76" alt="YROP logo"/></a><br/><strong>YROP</strong><br/><sub>Offline productivity workspace</sub><br/><a href="https://github.com/krishn4w/YROP">Explore project</a></td>
-<td align="center" valign="top" width="33%"><a href="SHOWCASE.md#chess-yu"><img src="assets/icons/chess-yu.svg" width="76" alt="Chess-Yu logo"/></a><br/><strong>Chess-Yu</strong><br/><sub>Chess, lessons and analysis</sub><br/><a href="SHOWCASE.md#chess-yu">Design showcase</a></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/krishn4w/MatH-Yu-"><img src="assets/icons/math-yu.svg" width="76" alt="MatH-Yu logo"/></a><br/><strong>MatH-Yu</strong><br/><sub>Calculation, solving and graphing</sub><br/><a href="https://github.com/krishn4w/MatH-Yu-/releases/download/v1.0.1/MatH-Yu-1.0.1.apk">APK v1.0.1</a> · <a href="SHOWCASE.md#math-yu">Design showcase</a></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/krishn4w/Chess-Yu"><img src="assets/icons/chess-yu.svg" width="76" alt="Chess-Yu logo"/></a><br/><strong>Chess-Yu</strong><br/><sub>Chess, lessons and analysis</sub><br/><a href="https://github.com/krishn4w/Chess-Yu/releases/download/v1.0.0/Chess-Yu-1.0.0.apk">APK v1.0.0</a></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/krishn4w/MatH-Yu-"><img src="assets/icons/math-yu.svg" width="76" alt="MatH-Yu logo"/></a><br/><strong>MatH-Yu</strong><br/><sub>Calculation, solving and graphing</sub><br/><a href="https://github.com/krishn4w/MatH-Yu-/releases/download/v1.0.1/MatH-Yu-1.0.1.apk">APK v1.0.1</a></td>
 </tr>
 </table>
 
-<sub>Host-Yu, YURO OTAKU, Youplay and MatH-Yu have public APKs. YROP is a public release-candidate project. Chess-Yu is shown as a design showcase while its release remains private.</sub>
+<sub>Five apps have public APKs. YROP is a public release-candidate project.</sub>
 
 ## Explore
 
