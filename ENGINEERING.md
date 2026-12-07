@@ -31,14 +31,16 @@ The documented stack is not a claim that every dependency's source is publicly u
 
 ## Public release snapshot
 
-| Product | Latest public APK tag | APK size (decimal MB) | Published date (UTC) |
+| Product | Latest public APK tag | APK size (decimal MB) | Published (IST) |
 | :--- | :--- | ---: | :--- |
-| YURO OTAKU | [1.0.6](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6) | 53.32 | 2026-12-05 |
-| Youplay | [1.0.0](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) | 26.91 | 2026-12-04 |
-| Chess-Yu | [v1.0.0](https://github.com/krishn4w/Chess-Yu/releases/tag/v1.0.0) | 2.19 | 2026-12-07 |
-| MatH-Yu | [v1.0.1](https://github.com/krishn4w/MatH-Yu-/releases/tag/v1.0.1) | 0.12 | 2026-12-07 |
-| Host-Yu | [v1.0.0](https://github.com/krishn4w/Host-Yu/releases/tag/v1.0.0) | 13.15 | 2026-12-07 |
+| YURO OTAKU | [1.0.6](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6) | 53.32 | 5 Dec 2026, 23:41 |
+| Youplay | [1.0.0](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) | 26.91 | 4 Dec 2026, 23:00 |
+| Chess-Yu | [v1.0.0](https://github.com/krishn4w/Chess-Yu/releases/tag/v1.0.0) | 2.19 | 7 Dec 2026, 20:43 |
+| MatH-Yu | [v1.0.1](https://github.com/krishn4w/MatH-Yu-/releases/tag/v1.0.1) | 0.12 | 7 Dec 2026, 20:43 |
+| Host-Yu | [v1.0.0](https://github.com/krishn4w/Host-Yu/releases/tag/v1.0.0) | 13.15 | 7 Dec 2026, 20:46 |
 | YROP | No published APK | — | — |
+
+The earlier [YURO v1.0.4 release](https://github.com/krishn4w/YURO-ANDROID/releases/tag/v1.0.4) was published 4 Dec 2026, 00:48 IST (3 Dec 2026, 19:18 UTC). The timeline includes both YURO releases. All display times are converted from GitHub `published_at` timestamps to Indian Standard Time (UTC+05:30), shown to the minute. These are release publication times, not repository visibility-change dates.
 
 Release information is from GitHub release and asset metadata on 7 December 2026. It is a snapshot, not live analytics or independent signature verification.
 

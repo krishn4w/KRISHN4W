@@ -46,7 +46,9 @@
 
 ## Release journal
 
-<img src="assets/editorial/release-journal.svg" width="100%" alt="Six public release tags across five Android apps, December 3 to 7, 2026"/>
+<img src="assets/editorial/release-journal.svg" width="100%" alt="Six APK releases across five Android apps, December 4–7, 2026, Indian Standard Time"/>
+
+<sub>Dates and times are GitHub release publication timestamps converted to IST, not the date a private repository became public.</sub>
 
 [Host-Yu](https://github.com/krishn4w/Host-Yu/releases) · [YURO](https://github.com/krishn4w/YURO-ANDROID/releases) · [Youplay](https://github.com/krishn4w/Youplay/releases) · [Chess-Yu](https://github.com/krishn4w/Chess-Yu/releases) · [MatH-Yu](https://github.com/krishn4w/MatH-Yu-/releases)
 
