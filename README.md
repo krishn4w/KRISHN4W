@@ -1,41 +1,48 @@
 <div align="center">
 
-<img src="assets/editorial/profile.svg" width="100%" alt="KRISHN4W: Yash Raj, independent Android developer"/>
+<img src="assets/editorial/profile.svg" width="100%" alt="KRISHN4W — Yash Raj, independent Android developer"/>
 
-**I build Android apps and developer tools that make more things possible on a phone.**
+**Build with purpose. Refine without limits.**
 
-[Products](#products) · [Device gallery](#on-device) · [Development lab](#development-lab) · [Engineering](#engineering)
+Android applications, developer tools and focused digital experiences.
+
+[Products](#products) · [Device gallery](#on-device) · [Development lab](#development-lab) · [Design showcase](SHOWCASE.md) · [Engineering](#engineering)
 
 </div>
 
+<img src="assets/release-dashboard.svg" width="100%" alt="Six showcased projects, three public APK releases, one public candidate and two private releases"/>
+
 ## Products
 
-<img src="assets/editorial/public.svg" width="100%" alt="Public builds and project documentation"/>
+<a href="https://github.com/krishn4w/Host-Yu"><img src="assets/product-host-yu.svg" width="100%" alt="Host-Yu"/></a>
 
-### Host-Yu
+Run local websites and compatible Python projects directly on Android. Edit code, inspect logs and export workspaces.
 
-A local web server and coding workspace for Android. Import a site or compatible Python project, edit files in tabs, and preview it in your browser. Localhost by default; LAN access is optional.
+**[Download v1.0.0 APK · 13.2 MB](https://github.com/krishn4w/Host-Yu/releases/download/v1.0.0/Host-Yu-1.0.0-arm64.apk)** · [Repository](https://github.com/krishn4w/Host-Yu) · [Release notes](https://github.com/krishn4w/Host-Yu/releases/tag/v1.0.0)
 
-[Repository](https://github.com/krishn4w/Host-Yu) · [Android release v1.0.0](https://github.com/krishn4w/Host-Yu/releases/tag/v1.0.0) · [Screenshots](GALLERY.md#host-yu)
+<br/>
 
-### Youplay
-
-Run compatible local Ren’Py visual novels offline. Import archives or folders, adjust the floating controls, and back up your saves.
-
-[Repository](https://github.com/krishn4w/Youplay) · [Android release 1.0.0](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) · [Screenshots](GALLERY.md#youplay)
-
-### YURO OTAKU Studio
+<a href="https://github.com/krishn4w/YURO-ANDROID"><img src="assets/product-yuro.svg" width="100%" alt="YURO OTAKU Studio"/></a>
 
 Discover anime and manga, organize a personal library, and read supported chapters and local archives. Online availability depends on the source.
 
-[Repository](https://github.com/krishn4w/YURO-ANDROID) · [Android release 1.0.6](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6) · [Screenshots](GALLERY.md#yuro-otaku-studio)
+**[Download 1.0.6 APK · 53.3 MB](https://github.com/krishn4w/YURO-ANDROID/releases/download/1.0.6/YURO-OTAKU-Studio-v1.0.6.apk)** · [Repository](https://github.com/krishn4w/YURO-ANDROID) · [Release notes](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6)
 
-### YROP
+<br/>
 
-An offline-first workspace for photos, PDF annotation, drawing, notes, and everyday files. The public repository documents the release candidate.
+<a href="https://github.com/krishn4w/Youplay"><img src="assets/product-youplay.svg" width="100%" alt="Youplay"/></a>
 
-[Repository](https://github.com/krishn4w/YROP) · [Feature guide](https://github.com/krishn4w/YROP/blob/main/docs/FEATURES.md) · [Screenshots](GALLERY.md#yrop)
+Play compatible local visual novels offline, import archives or folders, customize floating controls and back up saves.
 
+**[Download 1.0.0 APK · 26.9 MB](https://github.com/krishn4w/Youplay/releases/download/1.0.0/Youplay-1.0.0-arm64.apk)** · [Repository](https://github.com/krishn4w/Youplay) · [Release notes](https://github.com/krishn4w/Youplay/releases/tag/1.0.0)
+
+<br/>
+
+<a href="https://github.com/krishn4w/YROP"><img src="assets/product-yrop.svg" width="100%" alt="YROP"/></a>
+
+Offline-first productivity for photos, PDF markup, Office viewers, drawing, collages, notes and local files.
+
+**[Explore the release candidate](https://github.com/krishn4w/YROP)** · [Feature guide](https://github.com/krishn4w/YROP/blob/main/docs/FEATURES.md) · APK not published.
 
 ## On device
 
@@ -45,39 +52,65 @@ An offline-first workspace for photos, PDF annotation, drawing, notes, and every
 <tr>
 <td align="center" width="33%" valign="top"><a href="https://github.com/krishn4w/Host-Yu/blob/main/docs/screenshots/03-workspace.webp"><img src="https://raw.githubusercontent.com/krishn4w/Host-Yu/main/docs/screenshots/03-workspace.webp" width="210" alt="Code workspace"/></a><br/><strong>Host-Yu</strong><br/><sub>Code workspace</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/krishn4w/Youplay/blob/main/docs/assets/screenshots/library.webp"><img src="https://raw.githubusercontent.com/krishn4w/Youplay/main/docs/assets/screenshots/library.webp" width="210" alt="Game library"/></a><br/><strong>Youplay</strong><br/><sub>Game library</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/krishn4w/YROP/blob/main/art/screenshots/photo-editor.webp"><img src="https://raw.githubusercontent.com/krishn4w/YROP/main/art/screenshots/photo-editor.webp" width="210" alt="Photo editing"/></a><br/><strong>YROP</strong><br/><sub>Photo editor</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/krishn4w/YROP/blob/main/art/screenshots/photo-editor.webp"><img src="https://raw.githubusercontent.com/krishn4w/YROP/main/art/screenshots/photo-editor.webp" width="144" alt="Photo editing preview"/></a><br/><strong>YROP</strong><br/><sub>Photo editing preview</sub></td>
 </tr>
 </table>
 
-<a href="https://github.com/krishn4w/YURO-ANDROID/blob/main/assets/screenshots.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/screenshots.jpg" width="100%" alt="Eight screens: home, discovery, anime, manga, calendar, library, downloads and player"/></a>
+<a href="https://github.com/krishn4w/YURO-ANDROID/blob/main/assets/screenshots.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YURO-ANDROID/main/assets/screenshots.jpg" width="100%" alt="YURO OTAKU Studio interface gallery from an earlier build"/></a>
 
-<sub>Actual app captures. The YURO gallery shows an earlier interface build.</sub>
+<sub>Real app captures and compact previews; some show earlier builds. No simulated screens in this gallery.</sub>
 
-**[Browse the complete screenshot gallery →](GALLERY.md)**
+**[Explore the complete device gallery →](GALLERY.md)**
 
 ## Development lab
 
-<img src="assets/editorial/lab.svg" width="100%" alt="Development lab: chess and mathematics"/>
+<img src="assets/editorial/lab.svg" width="100%" alt="Chess and mathematics development lab"/>
 
-<img src="assets/product-chess-yu.svg" width="100%" alt="Chess-Yu: play, learn and analyze"/>
+<img src="assets/product-chess-yu.svg" width="100%" alt="Chess-Yu v1.0.0, private release"/>
 
-Practice offline against character opponents, play nearby by Bluetooth, or invite a friend to an online room. Review games, work through lessons, and export PGN. The engine’s practice scale is not a certified Elo rating.
+Offline chess, adjustable practice strength, Bluetooth and online friend rooms, lessons, game review and PGN. Practice strength is approximate, not certified Elo.
 
-<img src="assets/product-math-yu.svg" width="100%" alt="MatH-Yu: calculate, solve, graph and convert"/>
+<a href="assets/showcase/chess-yu/03-board.svg"><img src="assets/showcase/chess-yu/03-board.svg" width="100%" alt="Chess-Yu board study — feature illustration"/></a>
 
-A scientific calculator, solver for supported problem types, interactive 2D graphing, unit conversion, and phone-sensor tools. Core math works offline.
+<br/>
 
-<sub>Chess-Yu and MatH-Yu do not have public APK links here.</sub>
+<img src="assets/product-math-yu.svg" width="100%" alt="MatH-Yu v1.0.1, private release"/>
+
+Scientific calculation, supported equation and calculus solving, interactive Cartesian graphs, conversions, compass and level.
+
+<a href="assets/showcase/math-yu/03-graph.svg"><img src="assets/showcase/math-yu/03-graph.svg" width="100%" alt="MatH-Yu graphing — feature illustration"/></a>
+
+<sub>Illustrative feature artwork, not device screenshots. These apps have private GitHub releases; no public download links are provided.</sub>
+
+**[Explore all 12 interface banners →](SHOWCASE.md)**
 
 ## Engineering
 
-| Area | What I build with |
+| Area | Tools and technologies |
 | :--- | :--- |
 | Android | Kotlin, Java, C++, Android SDK, Gradle |
 | Web | HTML, CSS, JavaScript |
-| Developer tooling | Python and Git |
-| Product design | Touch-first layouts, restrained visual design, and offline workflows when practical |
+| Developer tooling | Python, Git |
+| Design | Touch-first interfaces, restrained visual design and offline workflows |
 
-[Browse all repositories](https://github.com/krishn4w?tab=repositories) · [GitHub activity](https://github.com/krishn4w?tab=overview)
+### Published source snapshot
 
-<sub>Created by krishn4w.</sub>
+<img src="assets/source-breakdown.svg" width="600" alt="Measured YURO Android Kotlin and C++ source bytes"/>
+
+<sub>Existing December 2026 YURO source snapshot, not coding time, skill level or whole-account language usage.</sub>
+
+## Activity
+
+<a href="https://github.com/krishn4w"><img src="https://github-readme-activity-graph.vercel.app/graph?username=krishn4w&amp;bg_color=080808&amp;color=cccccc&amp;line=ffffff&amp;point=ffffff&amp;area=true&amp;area_color=666666&amp;custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity"/></a>
+
+<sub>External contribution chart may be cached. [Native GitHub activity](https://github.com/krishn4w?tab=overview).</sub>
+
+---
+
+<div align="center">
+
+**KRISHN4W / Design thoughtfully. Build reliably. Keep improving.**
+
+[All public repositories](https://github.com/krishn4w?tab=repositories) · [Device gallery](GALLERY.md) · [Interface design showcase](SHOWCASE.md)
+
+</div>
