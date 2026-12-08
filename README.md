@@ -8,9 +8,16 @@
 
 </div>
 
-<img src="assets/editorial/ecosystem.svg" width="100%" alt="6 public app projects, 5 with public APKs, 1 release candidate"/>
+<img src="assets/editorial/ecosystem.svg" width="100%" alt="7 public app projects, 6 with public APKs, 1 release candidate"/>
 
 ## Projects
+
+<table>
+<tr>
+<td width="18%" align="center" valign="middle"><a href="https://github.com/krishn4w/YRcine"><img src="assets/icons/yrcine.svg" width="100" alt="YRcine original mark"/></a></td>
+<td valign="middle"><strong>YRcine</strong> · Latest public project<br/>Movies and television series, manga and a personal offline media library.<br/><sub>Native Android · 1.0.0 · Android 8+</sub><br/><a href="https://github.com/krishn4w/YRcine/raw/main/downloads/YRcine-1.0.0-Caveat-release-signed.apk"><strong>Download APK</strong></a> · <a href="https://github.com/krishn4w/YRcine">Repository</a> · <a href="GALLERY.md#yrcine">Screenshots</a></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -25,7 +32,7 @@
 </tr>
 </table>
 
-<sub>Five apps have public APKs. YROP is a public release-candidate project.</sub>
+<sub>Six apps have public APKs, including YRcine's repository-hosted installer. YROP is a public release-candidate project.</sub>
 
 ## Engineering
 
@@ -33,6 +40,7 @@
 
 | Project | Documented engineering |
 | :--- | :--- |
+| YRcine | Native Android · WebView playback · DLNA · Local media |
 | Host-Yu | Android SDK · Python 3.11 · Flask/WSGI · Local HTTP |
 | YURO OTAKU | Kotlin · C++/JNI · Media3 (native preview) |
 | Youplay | Ren’Py 8.6.2 · Android runtime · Native archive integration |
@@ -48,7 +56,9 @@
 
 <img src="assets/editorial/release-journal.svg" width="100%" alt="Six APK releases across five Android apps, December 4–7, 2026, Indian Standard Time"/>
 
-<sub>Dates and times are GitHub release publication timestamps converted to IST, not the date a private repository became public.</sub>
+<sub>Dates and times are GitHub release publication timestamps converted to IST, not the date a private repository became public. YRcine is listed separately because its APK is available without a formal release tag.</sub>
+
+**8 Dec 2026 — YRcine 1.0.0:** public APK availability verified. [Download](https://github.com/krishn4w/YRcine/raw/main/downloads/YRcine-1.0.0-Caveat-release-signed.apk) · [Project](https://github.com/krishn4w/YRcine).
 
 [Host-Yu](https://github.com/krishn4w/Host-Yu/releases) · [YURO](https://github.com/krishn4w/YURO-ANDROID/releases) · [Youplay](https://github.com/krishn4w/Youplay/releases) · [Chess-Yu](https://github.com/krishn4w/Chess-Yu/releases) · [MatH-Yu](https://github.com/krishn4w/MatH-Yu-/releases)
 

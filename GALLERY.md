@@ -2,7 +2,20 @@
 
 These are captures from the app repositories, not mockups. They may show earlier builds. Select a capture to open its source image.
 
-[Host-Yu](#host-yu) · [Youplay](#youplay) · [YROP](#yrop) · [YURO OTAKU Studio](#yuro-otaku-studio) · [Back to portfolio](README.md)
+[YRcine](#yrcine) · [Host-Yu](#host-yu) · [Youplay](#youplay) · [YROP](#yrop) · [YURO OTAKU Studio](#yuro-otaku-studio) · [Back to portfolio](README.md)
+
+## YRcine
+
+<table>
+<tr><td width="50%" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/01-home.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/01-home.jpg" width="255" alt="Home"/></a><br/><strong>Home</strong></td><td width="50%" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/02-movies.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/02-movies.jpg" width="255" alt="Movies"/></a><br/><strong>Movies</strong></td></tr>
+<tr><td width="50%" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/03-series.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/03-series.jpg" width="255" alt="Series"/></a><br/><strong>Series</strong></td><td width="50%" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/04-title-details.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/04-title-details.jpg" width="255" alt="Title details"/></a><br/><strong>Title details</strong></td></tr>
+<tr><td width="50%" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/05-episodes.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/05-episodes.jpg" width="255" alt="Episodes"/></a><br/><strong>Episodes</strong></td><td width="50%" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/06-manga.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/06-manga.jpg" width="255" alt="Manga"/></a><br/><strong>Manga</strong></td></tr>
+<tr><td colspan="2" align="center" valign="top"><a href="https://github.com/krishn4w/YRcine/blob/main/docs/screenshots/07-library.jpg"><img src="https://raw.githubusercontent.com/krishn4w/YRcine/main/docs/screenshots/07-library.jpg" width="255" alt="Library"/></a><br/><strong>Library</strong></td></tr>
+</table>
+
+<sub>Seven actual 899 × 2048 interface captures. Catalogue content may vary.</sub>
+
+[Visit YRcine](https://github.com/krishn4w/YRcine)
 
 ## Host-Yu
 
